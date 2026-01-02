@@ -1,0 +1,75 @@
+nodejs is a runtime environment for executing javascript code.
+built on chrome V8 engine.
+building server-side applications(api,websites,real-time apps).
+
+   adv
+asynchronous and non blocking
+single thread event loop       -   use single thread or function and even looping for multipole clients
+
+high performance - 
+cross-platform -
+npm - node package manager - speed up
+javascript everywhere
+rich eco system - open source libraries
+built in modules - like, http,path
+
+
+fast execution
+real time apps
+single language for both front and back
+modular community - easy to break app into smaller reusable mod
+large community - available on all platform to study
+scalability - handle huge amount of data
+json support
+
+
+
+modules - reusable block of code (fn,logic,variables)
+core mod - no need to install they are in build nodejs fs,http,path,url,os,events
+    fs-  use to interact with file system - reading,writing,deleting files
+            fs.mkdir- create fold
+            fs.writeFile - write a file
+            fs.appendFile - append data
+            fs.readFile - readFile
+            fs.unlink - deleteFile
+            fs.rmdir - remove fold
+
+            readFile and readFilesync   }
+                                              in all
+            writeFile and writeFilesync }
+ asynchronous- callbackuse cheyya
+ synchronous-callback fn use cheyyan pattula here we use try catch
+
+local mod - 
+third-party mod 
+
+
+----------http server------------
+used to create web servers and handle http requests/response.
+
+   basic method
+http.createServer()
+req(incoming request)
+res(outgoing request)
+
+
+Url mod
+helps all informations parse and format urls.
+hostname,pathname,searchParms
+
+
+events
+allows creation for custon events and listeners.
+on() listen to event
+emit() trigger event
+
+local modules
+is a module that create yourself in your proj
+lm are files you write and maintain.
+
+3rd party mod
+externsl package that you install using nom 
+eg: express - web framework
+    mongodb - mongodb ODM 
+    axios - http request
+    npm install express
